@@ -51,13 +51,7 @@ Kurulum tamamlandıktan sonra uygulama “streamlit run main.py” komutu ile ç
 
 Arıza noktaları sırasına göre çizilmiş rota
 
-2️⃣ ACO yakınsama grafiği
 
-Her iterasyonda gelişen en iyi çözüm mesafesi
-<img width="1919" height="944" alt="image" src="https://github.com/user-attachments/assets/c519e2d8-0369-4595-a6db-7d3bd5967eab" />
-<img width="1919" height="883" alt="image" src="https://github.com/user-attachments/assets/94935af2-9dce-48db-9328-8dc2fcf48081" />
-<img width="1189" height="913" alt="image" src="https://github.com/user-attachments/assets/11bc4b6b-d159-4123-b931-71c9b949809f" />
-<img width="1126" height="912" alt="image" src="https://github.com/user-attachments/assets/d85d6d05-7c2a-4ed0-909a-e72843c6baca" />
 🧑‍🎓 Öğrenci Bilgileri
 Adınız:YEŞİM
 Soyadınız:AYMA
