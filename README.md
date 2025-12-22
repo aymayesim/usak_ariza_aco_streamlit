@@ -45,6 +45,10 @@ aco_usak_elektrik_rutasi/
 📊 Çıktılar
 1️⃣ En iyi rota grafiği
 
+Projeyi çalıştırmak için öncelikle GitHub reposu bilgisayara klonlanmalıdır. Ardından Python sanal ortamı oluşturulmalı ve aktif edilmelidir. Sanal ortam aktif edildikten sonra requirements.txt dosyasında belirtilen gerekli Python kütüphaneleri yüklenmelidir. Adreslerin koordinatlarını alabilmek için Google Maps Geocoding API anahtarına ihtiyaç duyulmaktadır. Güvenlik sebebiyle bu anahtar GitHub reposuna eklenmemiştir. Bu nedenle proje dizini altında .streamlit klasörü oluşturulmalı ve içerisine secrets.toml dosyası eklenerek GOOGLE_MAPS_API_KEY değeri tanımlanmalıdır. Bu dosya .gitignore içerisinde yer almakta olup GitHub’a yüklenmemektedir.
+
+Kurulum tamamlandıktan sonra uygulama “streamlit run main.py” komutu ile çalıştırılır. Uygulama varsayılan olarak tarayıcıda localhost:8501 adresinde açılır. Uygulama çalıştığında Uşak iline ait 15 arıza noktası otomatik olarak sisteme yüklenir. Google Maps Geocoding API aracılığıyla adreslerin enlem ve boylam bilgileri alınır. Noktalar arasındaki mesafeler Haversine formülü kullanılarak hesaplanır ve elde edilen mesafe matrisi Karınca Kolonisi Algoritması’na girdi olarak verilir. Algoritma iterasyonlar boyunca çalıştırılarak en kısa toplam mesafeye sahip rota belirlenir.
+
 Arıza noktaları sırasına göre çizilmiş rota
 
 2️⃣ ACO yakınsama grafiği
@@ -58,8 +62,8 @@ Her iterasyonda gelişen en iyi çözüm mesafesi
 Adınız:YEŞİM
 Soyadınız:AYMA
 Okul Numaranız:2312721002
-GitHub Repo Bağlantısı:
-https://github.com/kullanici_adi/Proje2KarincaAlgoritmasi
+GitHub Repo Bağlantısı:https://github.com/aymayesim/usak_ariza_aco_streamlit
+
 
 
 
