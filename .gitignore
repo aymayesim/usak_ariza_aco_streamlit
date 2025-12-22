@@ -23,3 +23,7 @@ figure/
 .DS_Store
 .vscode/
 .idea/
+
+# Visual Studio
+.vs/
+/.streamlit/secrets.toml.txt
