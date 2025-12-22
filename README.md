@@ -49,7 +49,7 @@ Projeyi çalıştırmak için öncelikle GitHub reposu bilgisayara klonlanmalıd
 
 Kurulum tamamlandıktan sonra uygulama “streamlit run main.py” komutu ile çalıştırılır. Uygulama varsayılan olarak tarayıcıda localhost:8501 adresinde açılır. Uygulama çalıştığında Uşak iline ait 15 arıza noktası otomatik olarak sisteme yüklenir. Google Maps Geocoding API aracılığıyla adreslerin enlem ve boylam bilgileri alınır. Noktalar arasındaki mesafeler Haversine formülü kullanılarak hesaplanır ve elde edilen mesafe matrisi Karınca Kolonisi Algoritması’na girdi olarak verilir. Algoritma iterasyonlar boyunca çalıştırılarak en kısa toplam mesafeye sahip rota belirlenir.
 
-Arıza noktaları sırasına göre çizilmiş rota
+
 
 
 🧑‍🎓 Öğrenci Bilgileri
